@@ -1,6 +1,6 @@
 # SearchingPie
 indexed pi(e) — yum yum yummy!  
-<img src="thumbnail.png" width="100%" />
+<img src="cover.jpg" width="100%" style="aspect-ratio: 1 / 1; object-fit: cover; object-position: top;"/>
 
 ### quick setup
 visit SearchingPie [here](https://kpoovakan.github.io/searchingpie), no setup needed. enter any sequence of numbers (eight digits long or less) and search for its index (location) in the first hundred billion digits of pi! this fork specifically was inspired by the original project along with a little CSS.
